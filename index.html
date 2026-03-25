@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Centre de vacances dans les Pyrénées, Vallée d'Aspe. Jusqu'à 107 personnes. Colonies, classes découverte, groupes, séminaires. À 3 km du col du Somport.">
+  <meta name="keywords" content="centre vacances Pyrénées, colonie vacances, classe découverte montagne, séminaire montagne, vallée Aspe, Somport">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Chalet de Peyranère — Centre de vacances, Vallée d'Aspe">
+  <meta property="og:description" content="Un lieu de vie partagée dans les Pyrénées. Jusqu'à 107 personnes, toute l'année.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://somport-chalet-peyranere.fr">
+  <!-- <meta property="og:image" content="images/og-image.jpg"> -->
+
+  <title>Chalet de Peyranère — Centre de vacances, Vallée d'Aspe, Pyrénées</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Scroll reveal CSS (inline — léger) -->
+  <style>
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    [data-reveal].revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    [data-reveal][data-delay="1"] { transition-delay: 0.1s; }
+    [data-reveal][data-delay="2"] { transition-delay: 0.2s; }
+    [data-reveal][data-delay="3"] { transition-delay: 0.3s; }
+    [data-reveal][data-delay="4"] { transition-delay: 0.4s; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       NAVBAR
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="navbar__inner">
+
+      <a href="/" class="navbar__logo" aria-label="Chalet de Peyranère — Accueil">
+        <!-- SVG Logo Mark (isard simplifié) -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 4 C12 4, 8 8, 8 13 C8 18, 11 22, 16 24 C21 22, 24 18, 24 13 C24 8, 20 4, 16 4Z"
+                fill="none" stroke="#8A9E6A" stroke-width="1.2"/>
+          <path d="M13 13 C13 11, 14 9, 16 9 C18 9, 19 11, 19 13"
+                fill="none" stroke="#A8BE88" stroke-width="1" stroke-linecap="round"/>
+          <!-- Sommet / corne -->
+          <path d="M14 9 C14 6, 15 4, 16 3" fill="none" stroke="#7EBF6A" stroke-width="1" stroke-linecap="round"/>
+          <path d="M18 9 C18 7, 19 5, 20 4" fill="none" stroke="#7EBF6A" stroke-width="1" stroke-linecap="round"/>
+          <!-- Montagne en fond -->
+          <path d="M4 26 L10 18 L16 22 L22 15 L28 26 Z"
+                fill="#3D5C35" opacity="0.5"/>
+        </svg>
+
+        <div class="navbar__logo-text">
+          <span class="navbar__logo-top">Chalet de</span>
+          <span class="navbar__logo-name">Peyranère</span>
+        </div>
+      </a>
+
+      <ul class="navbar__links" role="list">
+        <li><a href="pages/sejours.html">Séjours</a></li>
+        <li><a href="pages/hebergement.html">Hébergement</a></li>
+        <li><a href="pages/activites.html">Activités</a></li>
+        <li><a href="pages/contact.html" class="btn btn--outline navbar__cta">Demander un devis</a></li>
+      </ul>
+
+      <button class="navbar__hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="navbar__mobile" id="mobile-menu" role="menu">
+      <a href="pages/sejours.html" role="menuitem">Séjours</a>
+      <a href="pages/hebergement.html" role="menuitem">Hébergement</a>
+      <a href="pages/activites.html" role="menuitem">Activités</a>
+      <a href="pages/contact.html" role="menuitem">Demander un devis</a>
+    </div>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       HERO
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="hero" aria-label="Présentation principale">
+    <div class="hero__bg">
+      <!-- Remplacer par une vraie photo du site -->
+      <div style="width:100%;height:100%;background:linear-gradient(160deg, #0E1A0C 0%, #1E2E1A 40%, #3D5C35 100%);"></div>
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          Vallée d'Aspe · Parc National des Pyrénées · 1 400 m
+        </div>
+
+        <h1>
+          Un lieu de vie<br>
+          <em>au cœur des Pyrénées</em>
+        </h1>
+
+        <p class="hero__lead">
+          Centre de vacances pour groupes de 5 à 107 personnes.
+          Colonies, classes découverte, séminaires, réunions de famille —
+          à 3 km du col du Somport et de l'Espagne.
+        </p>
+
+        <div class="hero__actions">
+          <a href="pages/contact.html" class="btn btn--primary btn--lg">
+            Demander un devis
+          </a>
+          <a href="pages/sejours.html" class="btn btn--outline btn--lg">
+            Découvrir les séjours
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Découvrir</span>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       CHIFFRES CLÉS
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="section--dark section--sm">
+    <div class="container">
+      <div class="stat-grid">
+        <div class="stat" data-reveal>
+          <div class="stat__number">107</div>
+          <div class="stat__label">places d'hébergement</div>
+        </div>
+        <div class="stat" data-reveal data-delay="1">
+          <div class="stat__number">4</div>
+          <div class="stat__label">espaces autonomes</div>
+        </div>
+        <div class="stat" data-reveal data-delay="2">
+          <div class="stat__number">20+</div>
+          <div class="stat__label">ans d'histoire</div>
+        </div>
+        <div class="stat" data-reveal data-delay="3">
+          <div class="stat__number">3km</div>
+          <div class="stat__label">du col du Somport</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       TYPES DE SÉJOURS
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="section section--parchment" id="sejours">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="eyebrow">Pour tous les groupes</span>
+        <h2>Choisissez votre séjour</h2>
+        <p>Du groupe scolaire à la réunion de famille, du séminaire d'entreprise à la retraite bien-être — Peyranère s'adapte à votre projet.</p>
+      </div>
+
+      <div class="grid grid--auto-md">
+
+        <article class="card" data-reveal>
+          <div class="card__image">
+            <!-- Remplacer par photo réelle -->
+            <div style="width:100%;height:100%;background:linear-gradient(135deg,#1E2E1A,#3D5C35);aspect-ratio:4/3;"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Non lucratif · Agréé EN</span>
+            <h3 class="card__title">Classes découverte</h3>
+            <p class="card__text">Neige, montagne, biodiversité. Programmes alignés sur les objectifs de l'Éducation Nationale. Agréé EN+JS.</p>
+            <a href="pages/sejours.html#scolaires" class="btn btn--ghost btn--sm">En savoir plus →</a>
+          </div>
+        </article>
+
+        <article class="card" data-reveal data-delay="1">
+          <div class="card__image">
+            <div style="width:100%;height:100%;background:linear-gradient(135deg,#2D3A1E,#5A6B40);aspect-ratio:4/3;"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Non lucratif · Tous âges</span>
+            <h3 class="card__title">Colonies de vacances</h3>
+            <p class="card__text">Séjours été 7 à 14 nuits. Tous organismes agréés. Vie collective, activités nature, découverte du Parc National.</p>
+            <a href="pages/sejours.html#colonies" class="btn btn--ghost btn--sm">En savoir plus →</a>
+          </div>
+        </article>
+
+        <article class="card" data-reveal data-delay="2">
+          <div class="card__image">
+            <div style="width:100%;height:100%;background:linear-gradient(135deg,#4A2C14,#C17B3A);aspect-ratio:4/3;"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Week-ends · Privatisation</span>
+            <h3 class="card__title">Réunions de famille</h3>
+            <p class="card__text">Cousinades, anniversaires, retrouvailles. Privatisation partielle ou totale. 40 à 107 personnes. Cuisine maison.</p>
+            <a href="pages/sejours.html#familles" class="btn btn--ghost btn--sm">En savoir plus →</a>
+          </div>
+        </article>
+
+        <article class="card" data-reveal data-delay="3">
+          <div class="card__image">
+            <div style="width:100%;height:100%;background:linear-gradient(135deg,#152410,#3D5C35);aspect-ratio:4/3;"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">PME · Déconnexion · Nature</span>
+            <h3 class="card__title">Séminaires d'équipe</h3>
+            <p class="card__text">2 nuits, 4 salles modulables, activité nature guidée, soirée conviviale. Cadre Parc National. Idéal hors-saison.</p>
+            <a href="pages/sejours.html#seminaires" class="btn btn--ghost btn--sm">En savoir plus →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       À PROPOS / LE LIEU
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="section section--snow" id="le-lieu">
+    <div class="container">
+      <div class="split split--60-40">
+
+        <div data-reveal>
+          <span class="eyebrow">Un lieu entre deux mondes</span>
+          <h2>Au col du Somport, entre France et Espagne</h2>
+          <p class="lead" style="margin-bottom: var(--space-6);">
+            À 1 400 m d'altitude, à 3 km de la frontière espagnole, sur le Chemin de Compostelle aragonais — Peyranère occupe un endroit unique dans le Parc National des Pyrénées.
+          </p>
+          <p style="margin-bottom:var(--space-8);">
+            Repris en 2020, le chalet joue depuis plus de 20 ans un rôle essentiel dans la découverte du patrimoine pyrénéen et la sensibilisation des jeunes à l'environnement.
+          </p>
+          <div class="flex gap-4 flex-wrap">
+            <div class="badge badge--green">Agréé EN + JS</div>
+            <div class="badge badge--green">Parc National</div>
+            <div class="badge badge--forest">Accessible en train</div>
+            <div class="badge badge--amber">Bilingue FR / ES</div>
+          </div>
+        </div>
+
+        <div data-reveal data-delay="2">
+          <!-- Illustration placeholder — remplacer par photo -->
+          <div style="
+            background: linear-gradient(160deg, #1E2E1A, #3D5C35, #8A9E6A);
+            border-radius: 12px;
+            aspect-ratio: 3/4;
+            display:flex;align-items:flex-end;padding:24px;
+          ">
+            <div>
+              <p style="color:#A8BE88;font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:4px;">À proximité</p>
+              <p style="color:#E8F5E4;font-family:Georgia,serif;font-size:1.1rem;">Espace nordique Somport · Station Candanchu · Lac d'Estaens · Fort du Portalet · Gare de Canfranc</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       TARIFS APERÇU
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="section section--parchment" id="tarifs">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="eyebrow">Transparence tarifaire</span>
+        <h2>Formules d'hébergement</h2>
+        <p>Tous les tarifs s'entendent par personne et par nuit. Groupes de 5 à 107 personnes.</p>
+      </div>
+
+      <div class="pricing-grid" data-reveal>
+
+        <div class="pricing-card">
+          <div class="pricing-card__name">Gestion libre</div>
+          <div class="pricing-card__price">26<span> €</span></div>
+          <div class="pricing-card__desc">par personne / nuit</div>
+          <ul class="pricing-card__includes">
+            <li>Hébergement</li>
+            <li>Ménage inclus</li>
+            <li>Accès cuisine</li>
+            <li>Wi-Fi</li>
+          </ul>
+          <a href="pages/contact.html" class="btn btn--ghost" style="width:100%;">Demander un devis</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured">
+          <div class="pricing-card__name">Demi-pension</div>
+          <div class="pricing-card__price">33<span> €</span></div>
+          <div class="pricing-card__desc">par personne / nuit</div>
+          <ul class="pricing-card__includes">
+            <li>Hébergement</li>
+            <li>Petit-déjeuner + 1 repas</li>
+            <li>Ménage inclus</li>
+            <li>Wi-Fi</li>
+          </ul>
+          <a href="pages/contact.html" class="btn btn--primary" style="width:100%;">Demander un devis</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card__name">Pension complète</div>
+          <div class="pricing-card__price">40<span> €</span></div>
+          <div class="pricing-card__desc">par personne / nuit</div>
+          <ul class="pricing-card__includes">
+            <li>Hébergement</li>
+            <li>3 repas par jour</li>
+            <li>Ménage inclus</li>
+            <li>Wi-Fi</li>
+          </ul>
+          <a href="pages/contact.html" class="btn btn--ghost" style="width:100%;">Demander un devis</a>
+        </div>
+
+      </div>
+
+      <p style="text-align:center;margin-top:var(--space-8);font-size:var(--text-sm);color:var(--color-text-muted);">
+        Tarifs indicatifs. Contactez-nous pour un devis personnalisé selon votre groupe et vos dates.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       CTA FINAL
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="cta-banner" data-reveal>
+        <div>
+          <h2>Votre prochain séjour<br>vous attend</h2>
+          <p>Disponibilités, devis personnalisé, questions sur les activités — répondons sous 24h.</p>
+        </div>
+        <div class="flex gap-4 flex-wrap">
+          <a href="pages/contact.html" class="btn btn--ember btn--lg">Demander un devis</a>
+          <a href="tel:0671960498" class="btn btn--outline btn--lg">06 71 96 04 98</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <div class="navbar__logo-text" style="margin-bottom:var(--space-4);">
+            <span class="navbar__logo-top">Chalet de</span>
+            <span class="navbar__logo-name">Peyranère</span>
+          </div>
+          <p class="footer__tagline">Un lieu de vie partagée au cœur du Parc National des Pyrénées, Vallée d'Aspe.</p>
+          <div class="flex gap-2 flex-wrap">
+            <span class="badge badge--forest">Agréé EN + JS</span>
+            <span class="badge badge--forest">1 400 m</span>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__col-title">Séjours</p>
+          <ul class="footer__links" role="list">
+            <li><a href="pages/sejours.html#scolaires">Classes découverte</a></li>
+            <li><a href="pages/sejours.html#colonies">Colonies de vacances</a></li>
+            <li><a href="pages/sejours.html#familles">Réunions de famille</a></li>
+            <li><a href="pages/sejours.html#seminaires">Séminaires d'équipe</a></li>
+            <li><a href="pages/sejours.html#bienetre">Retraites bien-être</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer__col-title">Le chalet</p>
+          <ul class="footer__links" role="list">
+            <li><a href="pages/hebergement.html">Hébergement</a></li>
+            <li><a href="pages/activites.html">Activités</a></li>
+            <li><a href="#tarifs">Tarifs</a></li>
+            <li><a href="#le-lieu">Le lieu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer__col-title">Contact</p>
+          <div class="footer__contact-item">
+            <span>📞</span>
+            <a href="tel:0671960498" class="footer__links">06 71 96 04 98</a>
+          </div>
+          <div class="footer__contact-item">
+            <span>✉</span>
+            <a href="mailto:peyranere@laposte.net" class="footer__links">peyranere@laposte.net</a>
+          </div>
+          <div class="footer__contact-item" style="margin-top:var(--space-4);">
+            <span>🚂</span>
+            <span style="font-size:var(--text-sm);">Gare d'Oloron-Ste-Marie puis bus SNCF</span>
+          </div>
+          <a href="pages/contact.html" class="btn btn--ember" style="margin-top:var(--space-5);width:100%;">
+            Demander un devis
+          </a>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Chalet de Peyranère. Tous droits réservés.</p>
+        <nav class="footer__legal" aria-label="Liens légaux">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique cookies</a>
+          <a href="#">Accessibilité</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

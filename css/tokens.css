@@ -1,0 +1,172 @@
+/* ==========================================================================
+   DESIGN TOKENS — Chalet de Peyranère
+   Direction créative : B+C (Le Passage + L'Atelier Nature)
+   ========================================================================== */
+
+:root {
+
+  /* ── COULEURS ─────────────────────────────────────────────────────────── */
+
+  /* Forêt profonde (nuit, col de montagne) */
+  --color-forest-950:  #0E1A0C;
+  --color-forest-900:  #1E2E1A;
+  --color-forest-800:  #2D3A1E;
+  --color-forest-700:  #3D5C35;
+  --color-forest-600:  #4A6B3F;
+
+  /* Mousse & fougère (vivant, organique) */
+  --color-moss-600:    #5A6B40;
+  --color-moss-500:    #6B7D50;
+  --color-moss-400:    #8A9E6A;
+  --color-moss-300:    #A8BE88;
+  --color-moss-200:    #C0D4A0;
+  --color-moss-100:    #DFF0CC;
+
+  /* Étoile & brume (clarté nocturne) */
+  --color-star-100:    #E8F5E4;
+  --color-star-50:     #F4FAF2;
+
+  /* Parchemin & sable (naturaliste, chaud) */
+  --color-parchment:   #F4F1E8;
+  --color-sand-400:    #C8B88A;
+  --color-sand-600:    #A8906A;
+  --color-sand-800:    #7A6240;
+
+  /* Terracotta (accent chaleur, cheminée) */
+  --color-ember-600:   #C17B3A;
+  --color-ember-400:   #E8A455;
+  --color-ember-100:   #FAE8D0;
+
+  /* Neige (espaces blancs, pureté) */
+  --color-snow:        #FDFCF8;
+  --color-white:       #FFFFFF;
+
+  /* ── SÉMANTIQUE ──────────────────────────────────────────────────────── */
+
+  --color-bg-primary:      var(--color-parchment);
+  --color-bg-dark:         var(--color-forest-900);
+  --color-bg-card:         var(--color-snow);
+  --color-bg-card-dark:    var(--color-forest-800);
+
+  --color-text-primary:    var(--color-forest-800);
+  --color-text-secondary:  var(--color-moss-500);
+  --color-text-muted:      var(--color-sand-600);
+  --color-text-inverse:    var(--color-star-100);
+  --color-text-accent:     var(--color-ember-600);
+
+  --color-border-light:    var(--color-sand-400);
+  --color-border-medium:   var(--color-moss-400);
+  --color-border-dark:     var(--color-forest-700);
+
+  --color-accent-primary:  var(--color-moss-600);
+  --color-accent-hover:    var(--color-forest-700);
+  --color-accent-light:    var(--color-moss-100);
+
+  /* ── TYPOGRAPHIE ─────────────────────────────────────────────────────── */
+
+  --font-serif:  'Georgia', 'Palatino Linotype', 'Book Antiqua', serif;
+  --font-sans:   'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:   'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Tailles */
+  --text-xs:     0.75rem;    /* 12px */
+  --text-sm:     0.875rem;   /* 14px */
+  --text-base:   1rem;       /* 16px */
+  --text-lg:     1.125rem;   /* 18px */
+  --text-xl:     1.25rem;    /* 20px */
+  --text-2xl:    1.5rem;     /* 24px */
+  --text-3xl:    1.875rem;   /* 30px */
+  --text-4xl:    2.25rem;    /* 36px */
+  --text-5xl:    3rem;       /* 48px */
+  --text-6xl:    3.75rem;    /* 60px */
+
+  /* Hauteurs de ligne */
+  --leading-tight:   1.25;
+  --leading-snug:    1.375;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose:   2;
+
+  /* Espacement des lettres */
+  --tracking-tight:    -0.025em;
+  --tracking-normal:   0em;
+  --tracking-wide:     0.05em;
+  --tracking-wider:    0.1em;
+  --tracking-widest:   0.2em;
+
+  /* ── ESPACEMENTS ─────────────────────────────────────────────────────── */
+
+  --space-1:    0.25rem;   /* 4px  */
+  --space-2:    0.5rem;    /* 8px  */
+  --space-3:    0.75rem;   /* 12px */
+  --space-4:    1rem;      /* 16px */
+  --space-5:    1.25rem;   /* 20px */
+  --space-6:    1.5rem;    /* 24px */
+  --space-8:    2rem;      /* 32px */
+  --space-10:   2.5rem;    /* 40px */
+  --space-12:   3rem;      /* 48px */
+  --space-16:   4rem;      /* 64px */
+  --space-20:   5rem;      /* 80px */
+  --space-24:   6rem;      /* 96px */
+  --space-32:   8rem;      /* 128px */
+
+  /* ── LAYOUT ──────────────────────────────────────────────────────────── */
+
+  --container-sm:   640px;
+  --container-md:   768px;
+  --container-lg:   1024px;
+  --container-xl:   1280px;
+  --container-2xl:  1440px;
+
+  --nav-height:     72px;
+  --section-pad-y:  var(--space-20);
+
+  /* ── BORDURES & RAYONS ───────────────────────────────────────────────── */
+
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   20px;
+  --radius-full: 9999px;
+
+  --border-width:   1px;
+  --border-width-2: 2px;
+
+  /* ── OMBRES ──────────────────────────────────────────────────────────── */
+
+  --shadow-sm:  0 1px 3px rgba(30, 46, 26, 0.08), 0 1px 2px rgba(30, 46, 26, 0.06);
+  --shadow-md:  0 4px 12px rgba(30, 46, 26, 0.10), 0 2px 4px rgba(30, 46, 26, 0.06);
+  --shadow-lg:  0 10px 30px rgba(30, 46, 26, 0.12), 0 4px 8px rgba(30, 46, 26, 0.08);
+  --shadow-xl:  0 20px 50px rgba(30, 46, 26, 0.15), 0 8px 16px rgba(30, 46, 26, 0.10);
+
+  /* ── TRANSITIONS ─────────────────────────────────────────────────────── */
+
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms ease;
+  --transition-slower: 600ms ease;
+
+  /* ── Z-INDEX ─────────────────────────────────────────────────────────── */
+
+  --z-below:    -1;
+  --z-base:      0;
+  --z-raised:   10;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  300;
+  --z-modal:    400;
+  --z-toast:    500;
+
+}
+
+/* ── Mode sombre (optionnel, activable plus tard) ────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-primary:    var(--color-forest-900);
+    --color-bg-card:       var(--color-forest-800);
+    --color-text-primary:  var(--color-star-100);
+    --color-text-secondary: var(--color-moss-300);
+    --color-text-muted:    var(--color-moss-400);
+    --color-border-light:  var(--color-forest-700);
+  }
+}

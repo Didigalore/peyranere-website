@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demandez un devis ou contactez le Chalet de Peyranère. Réponse sous 24h.">
+  <title>Contact & Devis — Chalet de Peyranère</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    [data-reveal] { opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease; }
+    [data-reveal].revealed { opacity:1;transform:translateY(0); }
+    [data-reveal][data-delay="1"] { transition-delay:.1s; }
+    [data-reveal][data-delay="2"] { transition-delay:.2s; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled">
+    <div class="navbar__inner">
+      <a href="../index.html" class="navbar__logo">
+        <div class="navbar__logo-text">
+          <span class="navbar__logo-top">Chalet de</span>
+          <span class="navbar__logo-name">Peyranère</span>
+        </div>
+      </a>
+      <ul class="navbar__links">
+        <li><a href="sejours.html">Séjours</a></li>
+        <li><a href="hebergement.html">Hébergement</a></li>
+        <li><a href="activites.html">Activités</a></li>
+        <li><a href="contact.html" class="btn btn--outline navbar__cta">Demander un devis</a></li>
+      </ul>
+      <button class="navbar__hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile">
+      <a href="sejours.html">Séjours</a>
+      <a href="hebergement.html">Hébergement</a>
+      <a href="activites.html">Activités</a>
+      <a href="contact.html">Demander un devis</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div style="background:var(--color-forest-900);padding:calc(var(--nav-height) + var(--space-12)) 0 var(--space-12);">
+    <div class="container">
+      <span class="eyebrow" style="color:var(--color-moss-400);">Réponse sous 24h</span>
+      <h1 style="color:var(--color-star-100);font-size:var(--text-4xl);">Contactez-nous</h1>
+      <p style="color:var(--color-moss-300);max-width:50ch;font-size:var(--text-lg);">
+        Un projet de séjour, une question sur la disponibilité, un devis personnalisé — nous sommes là.
+      </p>
+    </div>
+  </div>
+
+  <!-- FORM + INFO -->
+  <section class="section section--snow">
+    <div class="container">
+      <div class="split split--60-40">
+
+        <!-- Formulaire -->
+        <div data-reveal>
+          <h2 style="margin-bottom:var(--space-8);">Demande de devis</h2>
+
+          <form class="form" id="form-devis" novalidate>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label" for="prenom">Prénom *</label>
+                <input class="form__input" type="text" id="prenom" name="prenom" placeholder="Marie" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="nom">Nom *</label>
+                <input class="form__input" type="text" id="nom" name="nom" placeholder="Dupont" required>
+              </div>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="email">Email *</label>
+              <input class="form__input" type="email" id="email" name="email" placeholder="marie@exemple.fr" required>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="telephone">Téléphone</label>
+              <input class="form__input" type="tel" id="telephone" name="telephone" placeholder="06 XX XX XX XX">
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="type-sejour">Type de séjour *</label>
+              <select class="form__select" id="type-sejour" name="type-sejour" required>
+                <option value="">— Choisir —</option>
+                <option value="classe-decouverte">Classe découverte (scolaire)</option>
+                <option value="colonie">Colonie de vacances</option>
+                <option value="famille">Réunion de famille / Cousinade</option>
+                <option value="association">Association / Comité d'entreprise</option>
+                <option value="seminaire">Séminaire d'équipe (entreprise)</option>
+                <option value="bien-etre">Retraite bien-être / Yoga</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label" for="nb-personnes">Nombre de personnes *</label>
+                <input class="form__input" type="number" id="nb-personnes" name="nb-personnes" min="5" max="107" placeholder="Ex : 35" required>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="nb-nuits">Nombre de nuits</label>
+                <input class="form__input" type="number" id="nb-nuits" name="nb-nuits" min="1" placeholder="Ex : 5">
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label" for="date-arrivee">Date d'arrivée souhaitée</label>
+                <input class="form__input" type="date" id="date-arrivee" name="date-arrivee">
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="formule">Formule souhaitée</label>
+                <select class="form__select" id="formule" name="formule">
+                  <option value="">— Choisir —</option>
+                  <option value="pc">Pension complète</option>
+                  <option value="dp">Demi-pension</option>
+                  <option value="gl">Gestion libre</option>
+                  <option value="indecis">Je ne sais pas encore</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="message">Votre projet en quelques mots</label>
+              <textarea class="form__textarea" id="message" name="message" placeholder="Décrivez votre projet, vos besoins particuliers, vos questions…" rows="4"></textarea>
+            </div>
+
+            <div class="form__field">
+              <label style="display:flex;gap:var(--space-3);align-items:flex-start;cursor:pointer;">
+                <input type="checkbox" name="rgpd" required style="margin-top:3px;flex-shrink:0;">
+                <span class="form__hint">J'accepte que mes données soient utilisées pour traiter ma demande de devis, conformément à la politique de confidentialité du Chalet de Peyranère.</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--ember btn--lg" style="align-self:flex-start;">
+              Envoyer ma demande
+            </button>
+
+          </form>
+        </div>
+
+        <!-- Infos contact -->
+        <aside data-reveal data-delay="2">
+          <div style="position:sticky;top:calc(var(--nav-height) + var(--space-8));">
+
+            <h3 style="margin-bottom:var(--space-6);">Informations pratiques</h3>
+
+            <div style="display:flex;flex-direction:column;gap:var(--space-6);">
+
+              <div style="padding:var(--space-6);background:var(--color-parchment);border-radius:var(--radius-lg);border:1px solid var(--color-border-light);">
+                <p style="font-weight:500;margin-bottom:var(--space-3);">📞 Téléphone</p>
+                <a href="tel:0671960498" class="link" style="font-size:var(--text-lg);color:var(--color-accent-primary);">06 71 96 04 98</a>
+              </div>
+
+              <div style="padding:var(--space-6);background:var(--color-parchment);border-radius:var(--radius-lg);border:1px solid var(--color-border-light);">
+                <p style="font-weight:500;margin-bottom:var(--space-3);">✉ Email</p>
+                <a href="mailto:peyranere@laposte.net" class="link" style="color:var(--color-accent-primary);">peyranere@laposte.net</a>
+              </div>
+
+              <div style="padding:var(--space-6);background:var(--color-parchment);border-radius:var(--radius-lg);border:1px solid var(--color-border-light);">
+                <p style="font-weight:500;margin-bottom:var(--space-3);">🚂 Comment venir</p>
+                <p style="font-size:var(--text-sm);margin-bottom:var(--space-2);">Gare d'Oloron-Sainte-Marie puis bus SNCF jusqu'au centre.</p>
+                <p style="font-size:var(--text-sm);">Ligne Bedous → Canfranc, arrêt Peyranère (3 fois/jour toute l'année).</p>
+              </div>
+
+              <div style="padding:var(--space-6);background:var(--color-forest-900);border-radius:var(--radius-lg);">
+                <p style="color:var(--color-moss-300);font-size:var(--text-sm);margin-bottom:var(--space-3);">⏱ Délai de réponse</p>
+                <p style="color:var(--color-star-100);font-size:var(--text-lg);font-family:Georgia,serif;">Sous 24 heures</p>
+                <p style="color:var(--color-moss-400);font-size:var(--text-sm);margin-top:var(--space-2);">Du lundi au vendredi, 9h–18h</p>
+              </div>
+
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER MINIMAL -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Chalet de Peyranère</p>
+        <nav class="footer__legal">
+          <a href="#">Mentions légales</a>
+          <a href="#">Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

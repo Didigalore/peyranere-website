@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Séjours — Chalet de Peyranère</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    [data-reveal] { opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease; }
+    [data-reveal].revealed { opacity:1;transform:translateY(0); }
+  </style>
+</head>
+<body>
+  <nav class="navbar scrolled">
+    <div class="navbar__inner">
+      <a href="../index.html" class="navbar__logo">
+        <div class="navbar__logo-text">
+          <span class="navbar__logo-top">Chalet de</span>
+          <span class="navbar__logo-name">Peyranère</span>
+        </div>
+      </a>
+      <ul class="navbar__links">
+        <li><a href="sejours.html">Séjours</a></li>
+        <li><a href="hebergement.html">Séjours</a></li>
+        <li><a href="activites.html">Activités</a></li>
+        <li><a href="contact.html" class="btn btn--outline navbar__cta">Demander un devis</a></li>
+      </ul>
+      <button class="navbar__hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile">
+      <a href="sejours.html">Séjours</a>
+      <a href="hebergement.html">Séjours</a>
+      <a href="activites.html">Activités</a>
+      <a href="contact.html">Demander un devis</a>
+    </div>
+  </nav>
+
+  <div style="background:var(--color-forest-900);padding:calc(var(--nav-height) + var(--space-12)) 0 var(--space-12);">
+    <div class="container">
+      <span class="eyebrow" style="color:var(--color-moss-400);">Pour tous les groupes</span>
+      <h1 style="color:var(--color-star-100);">Séjours</h1>
+      <p style="color:var(--color-moss-300);max-width:52ch;font-size:var(--text-lg);">
+        Un centre confortable et modulable. 107 places réparties en 4 espaces autonomes.
+      </p>
+    </div>
+  </div>
+
+  <section class="section section--snow">
+    <div class="container">
+      <!-- TODO: Contenu hébergement — chambres, espaces communs, tarifs détaillés -->
+      <div class="section-header">
+        <p class="label">Page en construction</p>
+        <h2>Contenu à venir</h2>
+        <p>Cette page présentera en détail les chambres, espaces communs, équipements et tarifs.</p>
+        <a href="contact.html" class="btn btn--primary" style="margin-top:var(--space-6);">Demander un devis maintenant</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Chalet de Peyranère</p>
+        <nav class="footer__legal">
+          <a href="#">Mentions légales</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
